@@ -1,9 +1,9 @@
 const $ = s => document.querySelector(s);
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const defaults = { particles: true, glow: 50, dark: 65, blur: 0, sound: false, compact: false, reduce: calm, sort: "name" };
+const defaults = { particles: true, glow: 50, dark: 65, blur: 0, sound: false, compact: false, reduce: calm, sort: "added" };
 let opts = { ...defaults };
-try { Object.assign(opts, JSON.parse(localStorage.getItem("voqcl-settings-2"))); } catch {}
-const save = () => { try { localStorage.setItem("voqcl-settings-2", JSON.stringify(opts)); } catch {} };
+try { Object.assign(opts, JSON.parse(localStorage.getItem("voqcl-settings-3"))); } catch {}
+const save = () => { try { localStorage.setItem("voqcl-settings-3", JSON.stringify(opts)); } catch {} };
 
 // Trophy icons. A picture named in trophyImages (data.js) replaces the drawn one.
 const tones = { platinum: ["#fff", "#cfcfcf", "#fff"], gold: ["#f2f2f2", "#999", "#ddd"], silver: ["#bbb", "#5e5e5e", "#999"], bronze: ["#777", "#2c2c2c", "#5a5a5a"] };
@@ -41,13 +41,14 @@ $("#total").textContent = kinds.reduce((sum, k) => sum + (Number(trophies[k]) ||
 // Games
 const byName = (a, b) => a.title.localeCompare(b.title);
 const sorts = {
+  added: () => 0,
   name: byName,
   percent: (a, b) => b.percent - a.percent || byName(a, b),
   platinum: (a, b) => b.platinum - a.platinum || byName(a, b),
 };
 function drawGames() {
   const query = $("#search").value.trim().toLowerCase();
-  const found = games.filter(g => g.title.toLowerCase().includes(query)).sort(sorts[opts.sort] || byName);
+  const found = games.filter(g => g.title.toLowerCase().includes(query)).sort(sorts[opts.sort] || sorts.added);
   $("#count").textContent = found.length + (found.length === 1 ? " game" : " games");
   $("#games").replaceChildren(...found.map(g => {
     const pct = Math.min(100, Math.max(0, Number(g.percent) || 0));
