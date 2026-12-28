@@ -9,12 +9,12 @@ const trophies = { platinum: 2024, gold: 8353, silver: 21557, bronze: 79010 };
 const games = [
   { title: "Grand Theft Auto VI", percent: 100, platinum: true, icon: "gta6.png" },
   { title: "Grand Theft Auto V", percent: 100, platinum: true, icon: "gta5.png" },
-  { title: "Red Dead Redemption 2", percent: 100, platinum: true, icon: "" },
-  { title: "LA Noire", percent: 100, platinum: true, icon: "" },
-  { title: "Bully", percent: 100, platinum: true, icon: "" },
-  { title: "Elden Ring", percent: 100, platinum: true, icon: "" },
-  { title: "Last Of Us Part 1 Remastered", percent: 100, platinum: true, icon: "" },
-  { title: "Last Of Us Part 2 Remastered", percent: 100, platinum: true, icon: "" },
+  { title: "Red Dead Redemption 2", percent: 100, platinum: true, icon: "rdr2.png" },
+  { title: "LA Noire", percent: 100, platinum: true, icon: "lanoire.png" },
+  { title: "Bully", percent: 100, platinum: true, icon: "bully.png" },
+  { title: "Elden Ring", percent: 100, platinum: true, icon: "eldenring.png" },
+  { title: "Last Of Us Part 1 Remastered", percent: 100, platinum: true, icon: "tlou1.png" },
+  { title: "Last Of Us Part 2 Remastered", percent: 100, platinum: true, icon: "tlou2.png" },
 ];
 
 // Paste full links starting with https:// between the quotes.
