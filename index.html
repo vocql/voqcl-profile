@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="voqcl's PlayStation trophies, games and socials.">
+<meta name="theme-color" content="#000000">
+<title>voqcl</title>
+<link id="favicon" rel="icon" href="https://images.guns.lol/637041cec591a6ab27615f0e2db44d08f3ce0c55/jMDQiD.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="bg"></div><div id="shade"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<button id="gear" aria-label="Settings"><i class="fa-solid fa-gear"></i></button>
+
+<main>
+    <header>
+    <img src="https://images.guns.lol/637041cec591a6ab27615f0e2db44d08f3ce0c55/jMDQiD.png" alt="voqcl profile picture" width="128" height="128">
+    <h1>voqcl</h1>
+  </header>
+
+  <nav id="socials" aria-label="Social links"></nav>
+
+  <section class="panel" aria-labelledby="t-h">
+    <div class="head"><h2 id="t-h">Trophies</h2><p><strong id="total">0</strong> total</p></div>
+    <ul id="trophies"></ul>
+  </section>
+
+  <section class="panel" aria-labelledby="g-h">
+    <div class="head"><h2 id="g-h">Games</h2><p id="count" aria-live="polite"></p></div>
+    <div class="tools">
+      <input id="search" type="search" placeholder="Search games" aria-label="Search games">
+      <select id="sort" aria-label="Sort games">
+        <option value="name">Name</option>
+        <option value="percent">Percentage</option>
+        <option value="platinum">Platinum</option>
+      </select>
+    </div>
+    <ul id="games" tabindex="0" aria-label="Game list"></ul>
+  </section>
+</main>
+
+<dialog id="settings" aria-labelledby="s-h">
+  <div class="head"><h2 id="s-h">Settings</h2><button id="close" aria-label="Close settings"><i class="fa-solid fa-xmark"></i></button></div>
+  <label>Particles <input type="checkbox" data-key="particles"></label>
+  <label>Glow strength <input type="range" data-key="glow" min="0" max="100"></label>
+  <label>Background darkness <input type="range" data-key="dark" min="20" max="95"></label>
+  <label>Background blur <input type="range" data-key="blur" min="0" max="20"></label>
+  <label>Click sounds <input type="checkbox" data-key="sound"></label>
+  <label>Compact game list <input type="checkbox" data-key="compact"></label>
+  <label>Reduce animations <input type="checkbox" data-key="reduce"></label>
+  <button id="reset">Reset to default</button>
+</dialog>
+
+<script src="data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
