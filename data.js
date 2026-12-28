@@ -12,8 +12,8 @@ const games = [
   { title: "Red Dead Redemption 2", percent: 100, platinum: true, icon: "rdr2.jpg" },
   { title: "LA Noire", percent: 100, platinum: true, icon: "lanoire.jpg" },
   { title: "Bully", percent: 100, platinum: true, icon: "bully.jpg" },
-  { title: "Elden Ring", percent: 100, platinum: true, icon: "eldenring.png" },
-  { title: "Last Of Us Part 1 Remastered", percent: 100, platinum: true, icon: "tlou1.png" },
+  { title: "Elden Ring", percent: 100, platinum: true, icon: "eldenring.jpg" },
+  { title: "Last Of Us Part 1 Remastered", percent: 100, platinum: true, icon: "tlou1.jpg" },
   { title: "Last Of Us Part 2 Remastered", percent: 100, platinum: true, icon: "tlou2.png" },
 ];
 
