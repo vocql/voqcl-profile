@@ -1,13 +1,20 @@
 // ===== EDIT YOUR PROFILE HERE. This is the only file you need to change. =====
 
 // Trophy counts. The total adds itself up.
-const trophies = { platinum: 0, gold: 0, silver: 0, bronze: 0 };
+const trophies = { platinum: 2024, gold: 8353, silver: 21557, bronze: 79010 };
 
 // One line per game: title, percent (0-100), platinum (true or false),
 // and icon (a file name from the icons folder, or a full link; "" for none).
 // Keep the comma at the end of each line.
 const games = [
-  { title: "Grand Theft Auto", percent: 100, platinum: true, icon: "" },
+  { title: "Grand Theft Auto VI", percent: 100, platinum: true, icon: "gta6.png" },
+  { title: "Grand Theft Auto V", percent: 100, platinum: true, icon: "gta5.png" },
+  { title: "Red Dead Redemption 2", percent: 100, platinum: true, icon: "" },
+  { title: "LA Noire", percent: 100, platinum: true, icon: "" },
+  { title: "Bully", percent: 100, platinum: true, icon: "" },
+  { title: "Elden Ring", percent: 100, platinum: true, icon: "" },
+  { title: "Last Of Us Part 1 Remastered", percent: 100, platinum: true, icon: "" },
+  { title: "Last Of Us Part 2 Remastered", percent: 100, platinum: true, icon: "" },
 ];
 
 // Paste full links starting with https:// between the quotes.
