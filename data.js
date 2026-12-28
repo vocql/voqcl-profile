@@ -7,11 +7,11 @@ const trophies = { platinum: 2024, gold: 8353, silver: 21557, bronze: 79010 };
 // and icon (a file name from the icons folder, or a full link; "" for none).
 // Keep the comma at the end of each line.
 const games = [
-  { title: "Grand Theft Auto VI", percent: 100, platinum: true, icon: "gta6.jpeg" },
-  { title: "Grand Theft Auto V", percent: 100, platinum: true, icon: "gta5.png" },
-  { title: "Red Dead Redemption 2", percent: 100, platinum: true, icon: "rdr2.png" },
-  { title: "LA Noire", percent: 100, platinum: true, icon: "lanoire.png" },
-  { title: "Bully", percent: 100, platinum: true, icon: "bully.png" },
+  { title: "Grand Theft Auto VI", percent: 100, platinum: true, icon: "gta6.jpg" },
+  { title: "Grand Theft Auto V", percent: 100, platinum: true, icon: "gta5.jpg" },
+  { title: "Red Dead Redemption 2", percent: 100, platinum: true, icon: "rdr2.jpg" },
+  { title: "LA Noire", percent: 100, platinum: true, icon: "lanoire.jpg" },
+  { title: "Bully", percent: 100, platinum: true, icon: "bully.jpg" },
   { title: "Elden Ring", percent: 100, platinum: true, icon: "eldenring.png" },
   { title: "Last Of Us Part 1 Remastered", percent: 100, platinum: true, icon: "tlou1.png" },
   { title: "Last Of Us Part 2 Remastered", percent: 100, platinum: true, icon: "tlou2.png" },
