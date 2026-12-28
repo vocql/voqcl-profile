@@ -20,7 +20,7 @@ nav a[href]:hover,nav a:focus-visible{transform:scale(1.15);border-color:#fff}
 .head p{color:#bbb}.head strong{color:#fff;font-size:1.3rem}
 ul{list-style:none}
 #trophies{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;gap:8px}
-#trophies b{display:block;font-size:clamp(1.5rem,7vw,2.2rem);font-weight:300;font-variant-numeric:tabular-nums}
+#trophies b{display:block;font-size:clamp(1.15rem,5vw,1.6rem);font-weight:300;font-variant-numeric:tabular-nums}
 #trophies span{color:#bbb;text-transform:capitalize;font-size:.9rem}
 .cup{width:56px;height:56px;object-fit:contain}
 .mark{fill:#000;opacity:.6}
